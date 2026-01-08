@@ -1,0 +1,15 @@
+<%- include("partials/header", { title, activePage }) %>
+<div class="topics-box">
+  <h1><%= title %></h1>
+  <ul class="topics-list">
+    <% topics.forEach(t => { %>
+      <li><%= t %></li>
+    <% }) %>
+  </ul>
+  <% if (topics.length >= 4) { %>
+    <p class="message enough">You have enough topics for today.</p>
+  <% } else { %>
+    <p class="message more">Add more topics.</p>
+  <% } %>
+</div>
+<%- include("partials/footer") %>

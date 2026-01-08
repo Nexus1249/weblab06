@@ -1,0 +1,12 @@
+<html>
+<head>
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="navbar">
+    <a href="/" class="<%= activePage === 'home' ? 'active' : '' %>">Home</a> |
+    <a href="/syntax" class="<%= activePage === 'syntax' ? 'active' : '' %>">Syntax</a> |
+    <a href="/students" class="<%= activePage === 'students' ? 'active' : '' %>">Student</a>
+  </div>
+  <div class="content-container">
